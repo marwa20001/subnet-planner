@@ -1,0 +1,9 @@
+[
+  {"name": "Staff", "hosts": 300, "vlan": 10},
+  {"name": "Students", "hosts": 500, "vlan": 20},
+  {"name": "Labs", "hosts": 120, "vlan": 30},
+  {"name": "Servers", "hosts": 25, "vlan": 40},
+  {"name": "Printers", "hosts": 12, "vlan": 50},
+  {"name": "Management", "hosts": 6, "vlan": 99},
+  {"name": "WAN-ISP", "hosts": 2}
+]
