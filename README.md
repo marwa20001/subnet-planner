@@ -1,4 +1,6 @@
-# subnet-planner
+# Subnet Planner: VLSM and Cisco IOS Generator
+
+[![tests](https://github.com/marwa20001/subnet-planner/actions/workflows/tests.yml/badge.svg)](https://github.com/marwa20001/subnet-planner/actions/workflows/tests.yml)
 
 A command-line tool that turns a list of departments and host counts into a **VLSM addressing plan** and a ready-to-paste **Cisco IOS configuration** (router-on-a-stick sub-interfaces, DHCP pools and OSPF network statements).
 
